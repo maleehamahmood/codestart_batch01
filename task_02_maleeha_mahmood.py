@@ -79,6 +79,8 @@ elif marks >= 70:
       print("C")
 elif marks >= 50:
       print("D")
+elif marks >= 40:
+      print ("E") #added another condition for marks between 40 and 49
 else:
       print("F")
 

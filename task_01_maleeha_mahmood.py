@@ -92,7 +92,7 @@ print("Left over: " + str(float(Total) % float(Friends)))
 # --------------------------------------------------------------
 
 # Your code here
-Name = "Maleeha"
+Name = "Hadiya" #updated name to Hadiya
 Age = 25
 Height = 1.57
 IsStudent = True

@@ -173,7 +173,7 @@ while True:
 # with int() and append() to build a list of numbers.
 #
 # Write your code below:
-numbers = input("Enter 5 numbers: ").split()
+numbers = input("Enter 8 numbers: ").split() #changed 5 to 8 numbers
 numbers = [int(i) for i in numbers]
 sorted = sorted(numbers)
 total = sum(sorted)
