@@ -138,7 +138,7 @@ t2_readme_title = "Maleeha'sREADME.md"
 #     git log --oneline
 # and paste the output between the triple quotes.
 
-t3_git_log = """
+t3_git_log = """ updated name from maleeha to hadiya in task 1 added a new function in task 2 changed the numbers from 5 to 8 in task 4
 
 """
 
@@ -151,7 +151,7 @@ t3_git_log = """
 #     .venv/
 # Commit and push it. Paste its contents here.
 
-t4_gitignore = """
+t4_gitignore = """1922bae (HEAD -> main, origin/main, origin/HEAD) Add .gitignore
 
 """
 
