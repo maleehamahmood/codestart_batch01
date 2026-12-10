@@ -167,9 +167,10 @@ t4_gitignore = """1922bae (HEAD -> main, origin/main, origin/HEAD) Add .gitignor
 # 4. Check the change on GitHub.
 # Write the exact commands you used, one per line.
 
-t5_commands = """
-
-"""
+t5_commands = """git clone https://github.com/maleehamahmood/codestart_batch01.git
+git add README.md
+git commit -m "Edit README"
+git push"""
 
 
 # ------------------------------------------------------------
