@@ -168,8 +168,8 @@ t4_gitignore = """1922bae (HEAD -> main, origin/main, origin/HEAD) Add .gitignor
 # Write the exact commands you used, one per line.
 
 t5_commands = """git clone https://github.com/maleehamahmood/codestart_batch01.git
-git add README.md
-git commit -m "Edit README"
+git add Maleeha'sREADME.md
+git commit -m "Edit Maleeha'sREADME"
 git push"""
 
 
